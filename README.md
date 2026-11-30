@@ -1,12 +1,12 @@
-# Monit Sharma · Quantum Classroom
+# monitsharma.github.io
 
-The source repository for [monitsharma.github.io](https://monitsharma.github.io/): an open learning space for quantum computing, scientific computing, mathematics, programming, and technical writing.
+The source repository for the root of [monitsharma.github.io](https://monitsharma.github.io/). The main site is the portfolio at [monitsharma.github.io/portfolio](https://monitsharma.github.io/portfolio/); this repository's home page redirects there.
 
 ## What is here
 
-- **Quantum Classroom** — curated learning paths, codebooks, worked solutions, projects, and the browser-based [Practice Lab](practice.html).
-- **Personal writing** — Markdown-based articles under [`/writing/`](writing/), including article series, tags, search, RSS, and migrated Medium posts.
-- **Portfolio links** — the classroom connects to Monit’s project and portfolio pages without requiring a server-side application.
+- **Redirect** — [`index.html`](index.html) sends visitors to the portfolio.
+- **Writing** — the Markdown sources and build for essays under [`/writing/`](writing/), including series, tags, search and RSS. The build also exports each essay to the portfolio repository.
+- **Browser tools** — the [Practice Lab](practice.html) and [circuit simulator](simulator.html), kept as standalone pages.
 
 The site is a static GitHub Pages project. There is no database, login, or server runtime required to read the published pages.
 
@@ -20,10 +20,7 @@ npm run build
 npm test
 ```
 
-`npm run build` performs both build stages:
-
-1. `build:writing` validates the Markdown sources and generates the writing pages, search index, RSS feed, sitemap, and robots file.
-2. `build:legacy` renders the existing Pug-based project, program, and competition pages while preserving the hand-authored classroom homepage.
+`npm run build` validates the Markdown sources and generates the writing pages, search index, RSS feed, sitemap, and robots file.
 
 Useful checks:
 
@@ -70,12 +67,12 @@ Do not edit generated files in [`writing/`](writing/) directly. Edit the Markdow
 ```text
 content/writing/       Markdown posts, series, tags, and migration data
 writing/               Generated static writing pages and search assets
-scripts/               Writing, legacy, migration, and audit build scripts
+scripts/               Writing, migration, and audit build scripts
 tests/                 Node test suite and Markdown feature fixtures
 docs/                  Authoring and publishing notes
-views/                 Existing Pug templates for legacy pages
-index.html             Quantum Classroom homepage
+index.html             Redirect to the portfolio
 practice.html          Browser-based Practice Lab
+simulator.html         Browser-based circuit simulator
 ```
 
 ## Deployment

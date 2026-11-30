@@ -4,8 +4,7 @@
   "description": "Website for the Stanford Machine Learning Group",
   "main": "index.js",
   "scripts": {
-    "build": "npm run build:writing && npm run build:legacy",
-    "build:legacy": "node scripts/build-legacy.js",
+    "build": "npm run build:writing",
     "build:writing": "node scripts/writing-build.js",
     "migrate:medium": "node scripts/migrate-medium.js",
     "audit:links": "node scripts/audit-links.js",
