@@ -291,7 +291,8 @@ function renderPortfolioEssay(post) {
     '---',
   ].filter(Boolean).join('\n');
   const kicker = `<p class="essay-kicker">{{ topic.title | default: ${JSON.stringify(d.series || 'Essay')} | escape }}</p>`;
-  const header = `<h1>${esc(d.title)}</h1><p class="essay-dek">${esc(stripMarkdown(d.excerpt))}</p><div class="essay-meta"><span>${esc(dateText(d.date))}</span><span>${minutes} min read</span>${links}</div>`;
+  const updated = d.updated ? `<span>Updated ${esc(dateText(d.updated))}</span>` : '';
+  const header = `<h1>${esc(d.title)}</h1><p class="essay-dek">${esc(stripMarkdown(d.excerpt))}</p><div class="essay-meta"><span>${esc(dateText(d.date))}</span>${updated}<span>${minutes} min read</span>${links}</div>`;
   return `${front}
 {% include writing/essay-open.html %}
 <header class="essay-header">${kicker}{% raw %}${header}{% endraw %}</header>

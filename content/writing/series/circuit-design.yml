@@ -5,3 +5,4 @@ description: Making specific quantum circuits smaller — oracles, arithmetic, a
 articles:
   - quantum-phase-oracle-5329-to-111
   - the-hidden-arithmetic-behind-quantum-finance
+  - from-one-point-addition-to-a-shor-estimate-for-secp256k1

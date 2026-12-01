@@ -2,6 +2,7 @@
 title: "Simulating Quantum Chaos Without a Quantum Computer: 2560/3000 in the BlueQubit Midwest Quantum Hackathon"
 slug: simulating-quantum-chaos-without-a-quantum-computer
 date: 2026-11-22
+updated: 2026-11-26
 status: published
 series: Systems & Performance
 series_order: 2
@@ -238,6 +239,8 @@ Every extra gate is another place the Pauli sum is rotated and truncated. Mergin
 ---
 
 ## Reproducing this
+
+The [hackathon project page](https://monitsharma.github.io/portfolio/work/bluequbit-midwest-otoc/) has interactive charts for the submission history and the calibration probes.
 
 All the code is on GitHub: [github.com/MonitSharma/bluequbit-otoc-hackathon](https://github.com/MonitSharma/bluequbit-otoc-hackathon). The repository contains:
 

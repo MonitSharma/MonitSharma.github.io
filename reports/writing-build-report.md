@@ -1,13 +1,11 @@
 # Writing build report
 
-- Published posts: 12
+- Published posts: 13
 - Series: 5
 - Tags: 21
-- Warnings: 81
+- Warnings: 79
 
-- /Users/monitsharma/code_projects/personal_website/MonitSharma.github.io/content/writing/posts/shor-arithmetic-rsa-2048.md: image needs meaningful alt text: https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=8eca041d1408
 - /Users/monitsharma/code_projects/personal_website/MonitSharma.github.io/content/writing/posts/peaked-circuit-recovery-on-98-qubits.md: image needs meaningful alt text: https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=2e4d87e8d10e
-- /Users/monitsharma/code_projects/personal_website/MonitSharma.github.io/content/writing/posts/the-hidden-arithmetic-behind-quantum-finance.md: image needs meaningful alt text: https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=dcd6f4c5aa47
 - /Users/monitsharma/code_projects/personal_website/MonitSharma.github.io/content/writing/posts/quantum-phase-oracle-5329-to-111.md: image needs meaningful alt text: https://cdn-images-1.medium.com/max/554/1*yYxUYw8lVzQmOngkiUK7Zw.jpeg
 - /Users/monitsharma/code_projects/personal_website/MonitSharma.github.io/content/writing/posts/quantum-phase-oracle-5329-to-111.md: image needs meaningful alt text: https://cdn-images-1.medium.com/max/1024/1*74Z9JHET_DxlgS76RUlWPg.png
 - /Users/monitsharma/code_projects/personal_website/MonitSharma.github.io/content/writing/posts/quantum-phase-oracle-5329-to-111.md: image needs meaningful alt text: https://cdn-images-1.medium.com/max/1024/1*ldgx9FeGTFjA5RXlodg7og.png
